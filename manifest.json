@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nibali.display-modes",
+  "name": "Display Modes",
+  "version": "1.0.0",
+  "author": "nibali",
+  "description": "Shows the current refresh rate and lets you switch resolution and refresh rate",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Display Modes",
+    "description": "Current refresh rate, with resolution and refresh rate switching",
+    "category": "System",
+    "allowMultiple": false
+  }
+}

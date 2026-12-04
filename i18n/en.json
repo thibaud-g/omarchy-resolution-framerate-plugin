@@ -1,0 +1,13 @@
+{
+  "title": "Display modes",
+  "resolution": "Resolution",
+  "refreshRate": "Refresh rate",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · scale %4",
+  "vrrOn": "VRR on",
+  "confirm": { "one": "Keep this mode? Reverting in %1 second", "other": "Keep this mode? Reverting in %1 seconds" },
+  "keep": "Keep",
+  "revert": "Revert",
+  "saved": "Saved to monitors.lua",
+  "noMonitor": "No monitor found"
+}
