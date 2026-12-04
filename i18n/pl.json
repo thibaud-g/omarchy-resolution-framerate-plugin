@@ -1,0 +1,18 @@
+{
+  "title": "Tryby wyświetlania",
+  "resolution": "Rozdzielczość",
+  "refreshRate": "Częstotliwość odświeżania",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · skala %4",
+  "vrrOn": "VRR wł.",
+  "confirm": {
+    "one": "Zachować ten tryb? Przywrócenie za %1 sekundę",
+    "few": "Zachować ten tryb? Przywrócenie za %1 sekundy",
+    "many": "Zachować ten tryb? Przywrócenie za %1 sekund",
+    "other": "Zachować ten tryb? Przywrócenie za %1 sekundy"
+  },
+  "keep": "Zachowaj",
+  "revert": "Przywróć",
+  "saved": "Zapisano w monitors.lua",
+  "noMonitor": "Nie znaleziono monitora"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Skärmlägen",
+  "resolution": "Upplösning",
+  "refreshRate": "Uppdateringsfrekvens",
+  "monitor": "Skärm",
+  "status": "%1 × %2 · %3 Hz · skala %4",
+  "vrrOn": "VRR på",
+  "confirm": {
+    "one": "Behåll detta läge? Återställs om %1 sekund",
+    "other": "Behåll detta läge? Återställs om %1 sekunder"
+  },
+  "keep": "Behåll",
+  "revert": "Återställ",
+  "saved": "Sparat i monitors.lua",
+  "noMonitor": "Ingen skärm hittades"
+}

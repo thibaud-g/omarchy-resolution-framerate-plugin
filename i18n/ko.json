@@ -1,0 +1,15 @@
+{
+  "title": "디스플레이 모드",
+  "resolution": "해상도",
+  "refreshRate": "주사율",
+  "monitor": "모니터",
+  "status": "%1 × %2 · %3 Hz · 배율 %4",
+  "vrrOn": "VRR 켜짐",
+  "confirm": {
+    "other": "이 모드를 유지할까요? %1초 후 되돌립니다"
+  },
+  "keep": "유지",
+  "revert": "되돌리기",
+  "saved": "monitors.lua에 저장됨",
+  "noMonitor": "모니터를 찾을 수 없음"
+}

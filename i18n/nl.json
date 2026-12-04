@@ -1,0 +1,16 @@
+{
+  "title": "Weergavemodi",
+  "resolution": "Resolutie",
+  "refreshRate": "Verversingssnelheid",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · schaal %4",
+  "vrrOn": "VRR aan",
+  "confirm": {
+    "one": "Deze modus behouden? Terugzetten over %1 seconde",
+    "other": "Deze modus behouden? Terugzetten over %1 seconden"
+  },
+  "keep": "Behouden",
+  "revert": "Terugzetten",
+  "saved": "Opgeslagen in monitors.lua",
+  "noMonitor": "Geen monitor gevonden"
+}

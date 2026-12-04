@@ -1,0 +1,16 @@
+{
+  "title": "Modos de tela",
+  "resolution": "Resolução",
+  "refreshRate": "Taxa de atualização",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · escala %4",
+  "vrrOn": "VRR ativado",
+  "confirm": {
+    "one": "Manter este modo? Revertendo em %1 segundo",
+    "other": "Manter este modo? Revertendo em %1 segundos"
+  },
+  "keep": "Manter",
+  "revert": "Reverter",
+  "saved": "Salvo em monitors.lua",
+  "noMonitor": "Nenhum monitor encontrado"
+}

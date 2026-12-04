@@ -1,0 +1,16 @@
+{
+  "title": "Hali za onyesho",
+  "resolution": "Ubora wa skrini",
+  "refreshRate": "Kasi ya kuonyesha upya",
+  "monitor": "Kifuatiliaji",
+  "status": "%1 × %2 · %3 Hz · kipimo %4",
+  "vrrOn": "VRR imewashwa",
+  "confirm": {
+    "one": "Hifadhi hali hii? Inarejeshwa baada ya sekunde %1",
+    "other": "Hifadhi hali hii? Inarejeshwa baada ya sekunde %1"
+  },
+  "keep": "Hifadhi",
+  "revert": "Rejesha",
+  "saved": "Imehifadhiwa kwenye monitors.lua",
+  "noMonitor": "Hakuna kifuatiliaji kilichopatikana"
+}

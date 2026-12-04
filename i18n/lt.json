@@ -1,0 +1,17 @@
+{
+  "title": "Ekrano režimai",
+  "resolution": "Skyra",
+  "refreshRate": "Atnaujinimo dažnis",
+  "monitor": "Monitorius",
+  "status": "%1 × %2 · %3 Hz · mastelis %4",
+  "vrrOn": "VRR įjungta",
+  "confirm": {
+    "one": "Palikti šį režimą? Grąžinama po %1 sekundės",
+    "few": "Palikti šį režimą? Grąžinama po %1 sekundžių",
+    "other": "Palikti šį režimą? Grąžinama po %1 sekundžių"
+  },
+  "keep": "Palikti",
+  "revert": "Grąžinti",
+  "saved": "Įrašyta į monitors.lua",
+  "noMonitor": "Monitorius nerastas"
+}

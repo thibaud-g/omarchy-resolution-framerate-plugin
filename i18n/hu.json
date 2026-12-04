@@ -1,0 +1,16 @@
+{
+  "title": "Kijelzőmódok",
+  "resolution": "Felbontás",
+  "refreshRate": "Frissítési gyakoriság",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · méretezés %4",
+  "vrrOn": "VRR be",
+  "confirm": {
+    "one": "Megtartja ezt a módot? Visszaállás %1 másodperc múlva",
+    "other": "Megtartja ezt a módot? Visszaállás %1 másodperc múlva"
+  },
+  "keep": "Megtartás",
+  "revert": "Visszaállítás",
+  "saved": "Mentve a monitors.lua fájlba",
+  "noMonitor": "Nem található monitor"
+}

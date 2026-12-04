@@ -1,0 +1,16 @@
+{
+  "title": "Modes d'affichage",
+  "resolution": "Résolution",
+  "refreshRate": "Taux de rafraîchissement",
+  "monitor": "Écran",
+  "status": "%1 × %2 · %3 Hz · échelle %4",
+  "vrrOn": "VRR activé",
+  "confirm": {
+    "one": "Garder ce mode ? Retour dans %1 seconde",
+    "other": "Garder ce mode ? Retour dans %1 secondes"
+  },
+  "keep": "Garder",
+  "revert": "Rétablir",
+  "saved": "Enregistré dans monitors.lua",
+  "noMonitor": "Aucun écran détecté"
+}

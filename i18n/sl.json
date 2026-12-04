@@ -1,0 +1,18 @@
+{
+  "title": "Načini zaslona",
+  "resolution": "Ločljivost",
+  "refreshRate": "Hitrost osveževanja",
+  "monitor": "Zaslon",
+  "status": "%1 × %2 · %3 Hz · merilo %4",
+  "vrrOn": "VRR vklopljen",
+  "confirm": {
+    "one": "Ohranim ta način? Povrnitev čez %1 sekundo",
+    "two": "Ohranim ta način? Povrnitev čez %1 sekundi",
+    "few": "Ohranim ta način? Povrnitev čez %1 sekunde",
+    "other": "Ohranim ta način? Povrnitev čez %1 sekund"
+  },
+  "keep": "Ohrani",
+  "revert": "Povrni",
+  "saved": "Shranjeno v monitors.lua",
+  "noMonitor": "Zaslon ni bil najden"
+}

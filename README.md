@@ -7,6 +7,7 @@ An [Omarchy](https://omarchy.org/) shell plugin that shows the focused monitor's
 - Picks between monitors when more than one is connected
 - A new mode is applied live and **reverts after 15 seconds** unless you click **Keep** (or press Enter), so a bad mode can't lock you out
 - **Keep** saves the mode to `~/.config/hypr/monitors.lua`, so it survives a reboot
+- Follows the language chosen in Omarchy (all 50 Omarchy languages), switching live
 
 ## Install
 
@@ -23,8 +24,12 @@ Update later with `omarchy plugin update nibali.display-modes`, remove with `oma
 | `manifest.json` | Plugin manifest (bar widget) |
 | `Panel.qml` | Bar button and panel |
 | `persist-mode.sh` | Writes the kept mode into `~/.config/hypr/monitors.lua` |
-| `i18n/en.json` | English strings |
+| `i18n/<language>.json` | Strings for each Omarchy language |
 
 ## Requirements
 
 Omarchy with the Lua-based Hyprland config (`~/.config/hypr/monitors.lua`).
+
+## Translations
+
+Strings live in `i18n/<language>.json`. They were not reviewed by native speakers; corrections are welcome.

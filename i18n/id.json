@@ -1,0 +1,15 @@
+{
+  "title": "Mode tampilan",
+  "resolution": "Resolusi",
+  "refreshRate": "Laju penyegaran",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · skala %4",
+  "vrrOn": "VRR aktif",
+  "confirm": {
+    "other": "Pertahankan mode ini? Dikembalikan dalam %1 detik"
+  },
+  "keep": "Pertahankan",
+  "revert": "Kembalikan",
+  "saved": "Disimpan ke monitors.lua",
+  "noMonitor": "Monitor tidak ditemukan"
+}

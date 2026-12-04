@@ -1,0 +1,16 @@
+{
+  "title": "Näyttötilat",
+  "resolution": "Tarkkuus",
+  "refreshRate": "Virkistystaajuus",
+  "monitor": "Näyttö",
+  "status": "%1 × %2 · %3 Hz · skaalaus %4",
+  "vrrOn": "VRR päällä",
+  "confirm": {
+    "one": "Pidetäänkö tämä tila? Palautetaan %1 sekunnin kuluttua",
+    "other": "Pidetäänkö tämä tila? Palautetaan %1 sekunnin kuluttua"
+  },
+  "keep": "Pidä",
+  "revert": "Palauta",
+  "saved": "Tallennettu tiedostoon monitors.lua",
+  "noMonitor": "Näyttöä ei löytynyt"
+}

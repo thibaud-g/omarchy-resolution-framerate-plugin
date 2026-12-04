@@ -1,0 +1,19 @@
+{
+  "title": "Móid taispeána",
+  "resolution": "Taifeach",
+  "refreshRate": "Ráta athnuachana",
+  "monitor": "Monatóir",
+  "status": "%1 × %2 · %3 Hz · scála %4",
+  "vrrOn": "VRR air",
+  "confirm": {
+    "one": "An mód seo a choinneáil? Ag filleadh i gceann %1 soicind",
+    "two": "An mód seo a choinneáil? Ag filleadh i gceann %1 soicind",
+    "few": "An mód seo a choinneáil? Ag filleadh i gceann %1 soicind",
+    "many": "An mód seo a choinneáil? Ag filleadh i gceann %1 soicind",
+    "other": "An mód seo a choinneáil? Ag filleadh i gceann %1 soicind"
+  },
+  "keep": "Coinnigh",
+  "revert": "Fill ar ais",
+  "saved": "Sábháilte i monitors.lua",
+  "noMonitor": "Níor aimsíodh monatóir"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Displey rejimlari",
+  "resolution": "Ruxsat",
+  "refreshRate": "Yangilanish chastotasi",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · masshtab %4",
+  "vrrOn": "VRR yoqilgan",
+  "confirm": {
+    "one": "Bu rejim qolsinmi? %1 soniyadan keyin qaytariladi",
+    "other": "Bu rejim qolsinmi? %1 soniyadan keyin qaytariladi"
+  },
+  "keep": "Qoldirish",
+  "revert": "Qaytarish",
+  "saved": "monitors.lua fayliga saqlandi",
+  "noMonitor": "Monitor topilmadi"
+}

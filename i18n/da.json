@@ -1,0 +1,16 @@
+{
+  "title": "Skærmtilstande",
+  "resolution": "Opløsning",
+  "refreshRate": "Opdateringshastighed",
+  "monitor": "Skærm",
+  "status": "%1 × %2 · %3 Hz · skalering %4",
+  "vrrOn": "VRR til",
+  "confirm": {
+    "one": "Behold denne tilstand? Vender tilbage om %1 sekund",
+    "other": "Behold denne tilstand? Vender tilbage om %1 sekunder"
+  },
+  "keep": "Behold",
+  "revert": "Fortryd",
+  "saved": "Gemt i monitors.lua",
+  "noMonitor": "Ingen skærm fundet"
+}

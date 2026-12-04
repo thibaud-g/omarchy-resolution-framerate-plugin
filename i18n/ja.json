@@ -1,0 +1,15 @@
+{
+  "title": "ディスプレイモード",
+  "resolution": "解像度",
+  "refreshRate": "リフレッシュレート",
+  "monitor": "モニター",
+  "status": "%1 × %2 · %3 Hz · スケール %4",
+  "vrrOn": "VRR オン",
+  "confirm": {
+    "other": "このモードを維持しますか？ %1 秒後に元に戻ります"
+  },
+  "keep": "維持",
+  "revert": "元に戻す",
+  "saved": "monitors.lua に保存しました",
+  "noMonitor": "モニターが見つかりません"
+}

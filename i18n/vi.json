@@ -1,0 +1,15 @@
+{
+  "title": "Chế độ hiển thị",
+  "resolution": "Độ phân giải",
+  "refreshRate": "Tần số quét",
+  "monitor": "Màn hình",
+  "status": "%1 × %2 · %3 Hz · tỉ lệ %4",
+  "vrrOn": "VRR bật",
+  "confirm": {
+    "other": "Giữ chế độ này? Hoàn tác sau %1 giây"
+  },
+  "keep": "Giữ",
+  "revert": "Hoàn tác",
+  "saved": "Đã lưu vào monitors.lua",
+  "noMonitor": "Không tìm thấy màn hình"
+}

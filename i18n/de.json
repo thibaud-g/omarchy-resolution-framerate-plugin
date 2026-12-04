@@ -1,0 +1,16 @@
+{
+  "title": "Anzeigemodi",
+  "resolution": "Auflösung",
+  "refreshRate": "Bildwiederholrate",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · Skalierung %4",
+  "vrrOn": "VRR an",
+  "confirm": {
+    "one": "Diesen Modus behalten? Zurücksetzen in %1 Sekunde",
+    "other": "Diesen Modus behalten? Zurücksetzen in %1 Sekunden"
+  },
+  "keep": "Behalten",
+  "revert": "Zurücksetzen",
+  "saved": "In monitors.lua gespeichert",
+  "noMonitor": "Kein Monitor gefunden"
+}

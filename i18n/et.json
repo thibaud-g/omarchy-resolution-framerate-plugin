@@ -1,0 +1,16 @@
+{
+  "title": "Ekraanirežiimid",
+  "resolution": "Eraldusvõime",
+  "refreshRate": "Värskendussagedus",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · skaala %4",
+  "vrrOn": "VRR sees",
+  "confirm": {
+    "one": "Kas jätta see režiim? Taastatakse %1 sekundi pärast",
+    "other": "Kas jätta see režiim? Taastatakse %1 sekundi pärast"
+  },
+  "keep": "Jäta",
+  "revert": "Taasta",
+  "saved": "Salvestatud faili monitors.lua",
+  "noMonitor": "Monitori ei leitud"
+}

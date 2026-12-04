@@ -1,0 +1,16 @@
+{
+  "title": "Ekran modları",
+  "resolution": "Çözünürlük",
+  "refreshRate": "Yenileme hızı",
+  "monitor": "Monitör",
+  "status": "%1 × %2 · %3 Hz · ölçek %4",
+  "vrrOn": "VRR açık",
+  "confirm": {
+    "one": "Bu mod korunsun mu? %1 saniye içinde geri alınacak",
+    "other": "Bu mod korunsun mu? %1 saniye içinde geri alınacak"
+  },
+  "keep": "Koru",
+  "revert": "Geri al",
+  "saved": "monitors.lua dosyasına kaydedildi",
+  "noMonitor": "Monitör bulunamadı"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Skjermmoduser",
+  "resolution": "Oppløsning",
+  "refreshRate": "Oppdateringsfrekvens",
+  "monitor": "Skjerm",
+  "status": "%1 × %2 · %3 Hz · skalering %4",
+  "vrrOn": "VRR på",
+  "confirm": {
+    "one": "Beholde denne modusen? Tilbakestilles om %1 sekund",
+    "other": "Beholde denne modusen? Tilbakestilles om %1 sekunder"
+  },
+  "keep": "Behold",
+  "revert": "Tilbakestill",
+  "saved": "Lagret i monitors.lua",
+  "noMonitor": "Fant ingen skjerm"
+}

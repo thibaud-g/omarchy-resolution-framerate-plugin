@@ -1,0 +1,16 @@
+{
+  "title": "Modes de pantalla",
+  "resolution": "Resolució",
+  "refreshRate": "Freqüència d'actualització",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · escala %4",
+  "vrrOn": "VRR actiu",
+  "confirm": {
+    "one": "Mantenir aquest mode? Es revertirà en %1 segon",
+    "other": "Mantenir aquest mode? Es revertirà en %1 segons"
+  },
+  "keep": "Mantén",
+  "revert": "Reverteix",
+  "saved": "Desat a monitors.lua",
+  "noMonitor": "No s'ha trobat cap monitor"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Mod paparan",
+  "resolution": "Resolusi",
+  "refreshRate": "Kadar segar semula",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · skala %4",
+  "vrrOn": "VRR hidup",
+  "confirm": {
+    "other": "Kekalkan mod ini? Dikembalikan dalam %1 saat"
+  },
+  "keep": "Kekalkan",
+  "revert": "Kembalikan",
+  "saved": "Disimpan ke monitors.lua",
+  "noMonitor": "Tiada monitor ditemui"
+}

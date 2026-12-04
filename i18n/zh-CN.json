@@ -1,0 +1,15 @@
+{
+  "title": "显示模式",
+  "resolution": "分辨率",
+  "refreshRate": "刷新率",
+  "monitor": "显示器",
+  "status": "%1 × %2 · %3 Hz · 缩放 %4",
+  "vrrOn": "VRR 已开启",
+  "confirm": {
+    "other": "保留此模式？%1 秒后恢复"
+  },
+  "keep": "保留",
+  "revert": "恢复",
+  "saved": "已保存到 monitors.lua",
+  "noMonitor": "未找到显示器"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Displeja režīmi",
+  "resolution": "Izšķirtspēja",
+  "refreshRate": "Atsvaidzes intensitāte",
+  "monitor": "Monitors",
+  "status": "%1 × %2 · %3 Hz · mērogs %4",
+  "vrrOn": "VRR ieslēgts",
+  "confirm": {
+    "zero": "Paturēt šo režīmu? Atjaunošana pēc %1 sekundēm",
+    "one": "Paturēt šo režīmu? Atjaunošana pēc %1 sekundes",
+    "other": "Paturēt šo režīmu? Atjaunošana pēc %1 sekundēm"
+  },
+  "keep": "Paturēt",
+  "revert": "Atjaunot",
+  "saved": "Saglabāts monitors.lua",
+  "noMonitor": "Monitors nav atrasts"
+}

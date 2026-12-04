@@ -1,0 +1,17 @@
+{
+  "title": "Režimy zobrazení",
+  "resolution": "Rozlišení",
+  "refreshRate": "Obnovovací frekvence",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · měřítko %4",
+  "vrrOn": "VRR zapnuto",
+  "confirm": {
+    "one": "Ponechat tento režim? Návrat za %1 sekundu",
+    "few": "Ponechat tento režim? Návrat za %1 sekundy",
+    "other": "Ponechat tento režim? Návrat za %1 sekund"
+  },
+  "keep": "Ponechat",
+  "revert": "Vrátit",
+  "saved": "Uloženo do monitors.lua",
+  "noMonitor": "Nebyl nalezen žádný monitor"
+}

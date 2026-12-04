@@ -1,0 +1,16 @@
+{
+  "title": "Skjástillingar",
+  "resolution": "Upplausn",
+  "refreshRate": "Endurnýjunartíðni",
+  "monitor": "Skjár",
+  "status": "%1 × %2 · %3 Hz · kvarði %4",
+  "vrrOn": "VRR virkt",
+  "confirm": {
+    "one": "Halda þessari stillingu? Afturkallað eftir %1 sekúndu",
+    "other": "Halda þessari stillingu? Afturkallað eftir %1 sekúndur"
+  },
+  "keep": "Halda",
+  "revert": "Afturkalla",
+  "saved": "Vistað í monitors.lua",
+  "noMonitor": "Enginn skjár fannst"
+}

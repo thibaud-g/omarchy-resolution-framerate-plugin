@@ -1,0 +1,16 @@
+{
+  "title": "Mga display mode",
+  "resolution": "Resolution",
+  "refreshRate": "Refresh rate",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · scale %4",
+  "vrrOn": "VRR naka-on",
+  "confirm": {
+    "one": "Panatilihin ang mode na ito? Babalik sa loob ng %1 segundo",
+    "other": "Panatilihin ang mode na ito? Babalik sa loob ng %1 segundo"
+  },
+  "keep": "Panatilihin",
+  "revert": "Ibalik",
+  "saved": "Na-save sa monitors.lua",
+  "noMonitor": "Walang nakitang monitor"
+}

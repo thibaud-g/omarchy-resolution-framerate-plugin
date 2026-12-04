@@ -1,0 +1,17 @@
+{
+  "title": "Načini prikaza",
+  "resolution": "Razlučivost",
+  "refreshRate": "Frekvencija osvježavanja",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · skala %4",
+  "vrrOn": "VRR uključen",
+  "confirm": {
+    "one": "Zadržati ovaj način? Vraćanje za %1 sekundu",
+    "few": "Zadržati ovaj način? Vraćanje za %1 sekunde",
+    "other": "Zadržati ovaj način? Vraćanje za %1 sekundi"
+  },
+  "keep": "Zadrži",
+  "revert": "Vrati",
+  "saved": "Spremljeno u monitors.lua",
+  "noMonitor": "Nije pronađen monitor"
+}

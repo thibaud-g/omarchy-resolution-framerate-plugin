@@ -1,0 +1,17 @@
+{
+  "title": "Moduri de afișare",
+  "resolution": "Rezoluție",
+  "refreshRate": "Rată de reîmprospătare",
+  "monitor": "Monitor",
+  "status": "%1 × %2 · %3 Hz · scalare %4",
+  "vrrOn": "VRR activ",
+  "confirm": {
+    "one": "Păstrați acest mod? Revenire în %1 secundă",
+    "few": "Păstrați acest mod? Revenire în %1 secunde",
+    "other": "Păstrați acest mod? Revenire în %1 de secunde"
+  },
+  "keep": "Păstrează",
+  "revert": "Revino",
+  "saved": "Salvat în monitors.lua",
+  "noMonitor": "Niciun monitor găsit"
+}
